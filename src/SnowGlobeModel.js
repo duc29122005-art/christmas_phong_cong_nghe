@@ -154,7 +154,7 @@ function Texts() {
         font='/Inter_Bold.json'
         position={[-2.8, 3.3, 10]}
       >
-        ANDERSON MANCINI
+        Minh Đức 
         <meshPhysicalMaterial
           metalness={0.2}
           roughness={0.2}
@@ -170,24 +170,26 @@ function Texts() {
           fontSize='0.35'
           lineHeight={0.85}
         >
-          Wishing you a restful holiday season. {'\n\n'}May your Christmas be blessed with lots of love, peace, and happiness.
+          Gửi đến các anh chị phòng công nghệ {'\n\n'}Chúc mọi người một Giáng sinh tràn ngập yêu thương, bình an và hạnh phúc ạ
         </Text>
         <Text
+          font='/DancingScript-VariableFont_wght.ttf'
           maxWidth={2.5}
           textAlign='center'
           position={[0, 11.2, 0]}
-          fillOpacity={0.6}
+          fillOpacity={0.8}
           fontSize='0.1'
         >
-          I will be on vacation until January 8th. Thank you for all your support in 2023. Great things are coming in 2024. Please stay tunned.
+          P/s: Đây là món quà Giáng sinh nhỏ bé của em, mong mọi người thích ạ
         </Text>
         <Text
+          font='/DancingScript-VariableFont_wght.ttf'
           maxWidth={1.5}
           textAlign='center'
           position={[0, 10.8, 0]}
           fontSize='0.08'
         >
-          Anderson Mancini
+          Minh Đức
         </Text>
       </Billboard>
     </>

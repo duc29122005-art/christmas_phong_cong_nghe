@@ -1,6 +1,6 @@
 import { Canvas } from '@react-three/fiber'
-import { Loader, PositionalAudio } from '@react-three/drei'
-import { useState, Suspense, useRef, useEffect } from 'react'
+import { Loader } from '@react-three/drei'
+import { useState, Suspense, useRef } from 'react'
 import PostProcessingEffects from './PostProcessingEffects'
 import SnowGlobeModel from './SnowGlobeModel'
 import Overlay from './Overlay'
@@ -11,12 +11,13 @@ export default function App() {
   const [inside, setInside] = useState(false)
   const isMobile = window.innerWidth < 768
   const canvasConfig = { antialias: false, depth: false, stencil: false, alpha: false }
-  const [ready, setReady] = useState(false)
 
   return (
-    <>
+    <div style={{ height: '100%' }} onClickCapture={() => {
+      if (audioRef.current.paused) audioRef.current.play().catch(console.warn)
+    }}>
+      <audio ref={audioRef} src='/music.mp3' autoPlay loop />
       <Canvas
-        onClick={() => setReady(true)}
         gl={canvasConfig}
         camera={{ position: [0, 0, 5], fov: 35, far: 20000 }}
         dpr={1}
@@ -30,15 +31,6 @@ export default function App() {
             inside={inside}
           />
 
-          <PositionalAudio
-            ref={audioRef}
-            loop
-            url='/music.mp3'
-            distance={0.05}
-            autoplay={ready}
-            key={ready}
-          />
-
           <PostProcessingEffects />
         </Suspense>
       </Canvas>
@@ -47,6 +39,6 @@ export default function App() {
         setInside={setInside}
       />
       <Loader />
-    </>
+    </div>
   )
 }
