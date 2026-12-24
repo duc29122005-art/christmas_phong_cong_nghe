@@ -17,5 +17,8 @@ npm start
 
 # Build for production in the dist/ directory
 npm run build
+
+# Run project after build
+serve -s build
 ```
 # christmas_phong_cong_nghe
