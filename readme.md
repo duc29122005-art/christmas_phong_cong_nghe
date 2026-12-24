@@ -2,7 +2,6 @@
 
 Christmas scene using threejs, react three fiber and gaussian splatting
 
-[![screenshot](https://threejs-christmas.vercel.app/Christmas.jpg)](https://threejs-christmas.vercel.app/)
 
 ## Setup
 
